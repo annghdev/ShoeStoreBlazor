@@ -1,8 +1,6 @@
-# 👟 ShoeStore - Hệ thống Quản lý Cửa hàng Giày
+# 👟 ShoeStore - Hệ thống Quản lý Cửa hàng bán Giày online
 
 <div align="center">
-
-![ShoeStore Logo](WebApp/wwwroot/logo.png)
 
 **Hệ thống thương mại điện tử hoàn chỉnh cho cửa hàng giày dép**
 
